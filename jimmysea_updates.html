@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JimmySea Updates</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f3f0;
+    color: #292323;
+  }
+  header {
+    padding: 28px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #dce9e8, #f3dfd8);
+  }
+  header h1 { margin: 0; font-size: 34px; }
+  header p { margin: 8px 0 0; color: #665b59; }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    background: white;
+    position: sticky;
+    top: 0;
+  }
+  nav a {
+    text-decoration: none;
+    color: #3d3737;
+    padding: 8px 14px;
+    border-radius: 20px;
+  }
+  nav a:hover { background: #eee4e1; }
+  main { max-width: 900px; margin: auto; padding: 28px 18px; }
+  .hero {
+    background: white;
+    padding: 28px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 6px 25px #00000010;
+  }
+  .hero h2 { margin-top: 0; }
+  .button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    border-radius: 22px;
+    background: #4f6f70;
+    color: white;
+    text-decoration: none;
+  }
+  section { margin-top: 30px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px #0000000d;
+  }
+  .tag {
+    font-size: 12px;
+    background: #eee4e1;
+    padding: 5px 9px;
+    border-radius: 12px;
+  }
+  footer {
+    margin-top: 40px;
+    padding: 25px;
+    text-align: center;
+    background: #292323;
+    color: white;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>JimmySea Updates ♡</h1>
+  <p>Your fanpage for Jimmy & Sea</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#updates">Updates</a>
+  <a href="#about">About</a>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <h2>Welcome to JimmySea Updates!</h2>
+    <p>A fan-made space for updates, moments, projects and news about Jimmy and Sea.</p>
+    <a class="button" href="#updates">See Updates</a>
+  </section>
+
+  <section id="updates">
+    <h2>Latest Updates</h2>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">UPDATE</span>
+        <h3>New post / appearance</h3>
+        <p>Add the latest JimmySea update here with the date and a short description.</p>
+      </article>
+      <article class="card">
+        <span class="tag">PROJECT</span>
+        <h3>Project news</h3>
+        <p>Add information about a new project, event or official announcement here.</p>
+      </article>
+      <article class="card">
+        <span class="tag">FAN SPACE</span>
+        <h3>Favorite moment</h3>
+        <p>Share a favorite photo, clip or memorable JimmySea moment.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="hero">
+    <h2>About this fanpage</h2>
+    <p>This is an unofficial fan-made website. It is created for fans and is not affiliated with Jimmy, Sea, GMMTV, or their management.</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 JimmySea Updates · Fan-made page
+</footer>
+
+</body>
+</html>
